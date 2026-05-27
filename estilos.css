@@ -1,0 +1,95 @@
+/* Estilos Generales y Reset */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #fbcad5; /* Fondo rosa pastel */
+    color: #333333;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden; /* Bloquea por completo el scroll */
+    padding: 1.5rem 1rem;
+}
+
+/* Encabezado - Contenedor del Logo */
+header {
+    width: 100%;
+    max-width: 520px; 
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 2vh;
+}
+
+.logo-sitio {
+    width: 115%; /* Mantiene el ajuste visual que te quedó bien antes */
+    max-width: 115%;
+    max-height: 32vh; /* Reducido un poquito para dar aire al texto */
+    height: auto;
+    object-fit: contain;
+}
+
+/* Contenedor Principal (Tarjeta Blanca) */
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 520px; 
+}
+
+/* Tarjeta Blanca "Tienda en construcción" */
+.tarjeta-espera {
+    background-color: #ffffff;
+    padding: 2rem 2rem; /* Más compacto verticalmente para evitar el scroll */
+    border-radius: 24px; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    text-align: center;
+    width: 100%;
+}
+
+/* Textos internos de la tarjeta */
+.tarjeta-espera h2 {
+    font-size: 1.8rem; /* Tamaño equilibrado */
+    color: #222222;
+    margin-top: 0;
+    margin-bottom: 0.8rem;
+    font-weight: 500;
+    letter-spacing: -0.5px;
+}
+
+.frase-espera {
+    font-size: 1.05rem; /* Un pelín más chica para que quepa todo el texto nuevo */
+    line-height: 1.45;
+    color: #444444;
+    margin-top: 0;
+    margin-bottom: 1.2rem;
+}
+
+.indicador-pronto {
+    font-size: 1.1rem;
+    color: #222222;
+    font-weight: 500;
+}
+
+/* Pie de página */
+footer {
+    width: 100%;
+    text-align: center;
+    padding-top: 0.5rem;
+    font-size: 0.85rem;
+    color: #222222;
+}
